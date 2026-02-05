@@ -1,0 +1,79 @@
+ 
+.large-box {
+
+ background-color: aqua;  
+ padding: 10em;
+}
+.box-0 {
+
+    width: 300px;
+    height: 200px;
+    border: 1px solid ;
+    padding: 10px;
+    background-color: blueviolet;
+        font-family: "Faster One", system-ui;
+        text-align: center;
+    .Text-01{
+        text-shadow: 2px 2px 3px yellow;
+        font-size: 20px;
+    }
+      
+
+    }
+
+    
+     
+.box-1 {
+
+    width: 300px;
+    height: 200px;
+    border: 1px solid ;
+    padding: 10px;
+    background-color: darkgreen;
+     font-family: "Allerta Stencil", sans-serif;
+     font-weight: bold;
+     text-align: center;
+     
+
+     .Text-02 {
+        text-shadow: 4px 4px 6px yellowgreen;
+        font-size: 20px;
+
+     }
+    
+
+}
+.box-2 {
+
+    width: 300px;
+    height: 200px;
+    border: 1px solid ;
+    padding: 10px;
+    background-color: crimson;
+    font-family: "Allerta Stencil", sans-serif;
+    font-style: oblique;
+    font-weight: 600;
+    text-align: center;
+    .Text-03 {
+        text-shadow: 2px 2px 3px darkorange;
+    }
+}
+#link {
+    
+
+     a:link {
+            text-decoration: none;
+            color: crimson;
+            font-size: larger;
+        }
+
+        a:focus {
+            text-decoration: wavy underline;
+        }
+
+        a:visited {
+            color: darkolivegreen;
+        }
+
+    } 
+}
